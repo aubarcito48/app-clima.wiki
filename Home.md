@@ -10,6 +10,14 @@ Componente | Tecnología o servicio
 - Publicación del frontend | Vercel
 - Publicación del backend | Render
 
+## Documentación
+
+| Documento | Contenido | Estado |
+|---|---|---|
+| Documento del proyecto | Descripción, objetivos, alcance, requisitos, arquitectura, riesgos y calidad. | [docx](https://docs.google.com/document/d/1ydIC6nia3ONIbJG0jo3qVdk48mGtqNnNiUJZ4E6IbUo/edit?usp=sharing) |
+| Planilla de gestión | Product Backlog, Sprint Backlog, INVEST, trazabilidad, Gantt y casos de prueba. | [excel ](https://docs.google.com/spreadsheets/d/1axCe-hcz8Qez6w0j6d4Y9gziRAZ0l5cnFX48HUtQFWQ/edit?usp=sharing)|
+
+
 <h2><span>Organización</span></h2><p><span>El trabajo del frontend se divide en </span><strong><span>10 tareas, TK01–TK10</span></strong><span>, dentro del primer incremento. El seguimiento se realizará con GitHub Issues y un tablero con los estados </span><strong><span>Pendiente, En curso y Terminado</span></strong><span>.</span></p><h2><span>Documentación</span></h2><ul data-spread="false"><li><p><strong><span>Documentacion_Frontend_Clima_Inteligente.docx</span></strong><span>: objetivos, alcance, requisitos, arquitectura, contrato propuesto, calidad y riesgos.</span></p></li><li><p><strong><span>Planificacion_Frontend_Clima_Inteligente.xlsx</span></strong><span>: Product Backlog, Sprint 1, revisión INVEST, trazabilidad, Gantt relativo y casos de prueba.</span></p></li><li><p><strong><span>Tareas_Frontend_Clima_Inteligente.md</span></strong><span>: contenido de las 10 tarjetas para copiar a GitHub Issues.</span></p></li></ul><h2><span>Seguimiento de tareas y calidad</span></h2><p><span>Cada issue registrará objetivo, actividades, criterios de aceptación, prioridad, tamaño, responsable, dependencias, requisitos, pruebas y evidencia. Las revisiones incluirán pruebas funcionales, accesibilidad, regresión y automatización con Playwright.</span></p><h2><span>
 </body>
 </html>
